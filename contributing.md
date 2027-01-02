@@ -195,6 +195,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Garry's Mod · Updated 2027-01-01 · Shared under the MIT License*
+*Garry's Mod · Updated 2027-01-02 · Shared under the MIT License*
 
-<!-- updated 2027-01-01 -->
+<!-- updated 2027-01-02 -->
